@@ -1,0 +1,25 @@
+{
+  "name": "node-sqlite-example",
+  "version": "1.0.0",
+  "description": "Exemplo de teste da biblioteca padrão SQLite do Node com servidor HTTP",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
